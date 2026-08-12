@@ -1,0 +1,30 @@
+{
+  "name": "shader-ui",
+  "version": "0.1.0",
+  "description": "Drop-in WebGL background components for React. Nebula, particle field, flow field, aurora, liquid metal — every one is a single JSX tag. Ships as MIT.",
+  "keywords": ["react", "webgl", "shader", "background", "hero", "nebula", "aurora", "components"],
+  "author": "Sa'ood Williams",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/CACTUSCASH/shader-ui.git" },
+  "homepage": "https://github.com/CACTUSCASH/shader-ui",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.mjs", "require": "./dist/index.cjs" }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": { "react": ">=17.0.0" },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "react": "18.3.1",
+    "tsup": "^8.0.0",
+    "typescript": "^5.6.0"
+  },
+  "sideEffects": false
+}
